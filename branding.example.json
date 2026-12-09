@@ -1,0 +1,12 @@
+{
+  "DisplayName": "S2H IIS Express Manager",
+  "BrandName": "S2H",
+  "AuthorLine": "by Scott Emick",
+  "AccentColor": "#006C74",
+  "SplashAccentColor": "#FFAE3C",
+  "IconFile": "",
+  "SplashFile": "",
+  "FallbackImage": "",
+  "UseBuiltInArtwork": true,
+  "UseBuiltInIcon": true
+}

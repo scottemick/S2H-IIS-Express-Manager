@@ -1,0 +1,27 @@
+# Installation-specific configuration, company artwork and runtime state
+manager.json
+branding.json
+sites.json
+Branding/
+Requests/
+CatalogHistory/
+Hosts/
+State/
+*.jsonl
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+*.pfx
+*.p12
+*.key
+.env*
+!.env.example
+bin/
+obj/
+artifacts/
+.vs/
+.idea/
+*Test-*/
+TestFixtures/
